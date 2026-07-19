@@ -1,8 +1,6 @@
 node_modules
 dist
 .DS_Store
-.env
-.env.local
 .env.*.local
 npm-debug.log*
 yarn-debug.log*
@@ -14,3 +12,4 @@ temp_interactive_push.bat
 branch_structure.json
 .gitignore
 **/Microsoft/Windows/PowerShell/ModuleAnalysisCache
+config.bat
